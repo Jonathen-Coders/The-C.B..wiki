@@ -6,19 +6,14 @@ Welcome to the official wiki for the C.B. Bot. This bot is currently a work in p
 
 ## Getting Started
 
-Here's how you can install and run the C.B. Bot:
-
-1. Step 1...
-2. Step 2...
-3. Step 3...
 
 ## Usage
 
 Here are some examples of how to use the C.B. Bot:
 
-- Example 1...
-- Example 2...
-- Example 3...
+- Moderation commands
+- Economy Commands(WIP debating on keeping them)
+- Admin Commands
 
 ## Contributing
 
