@@ -20,9 +20,9 @@ Here are some examples of how to use the C.B. Bot:
 We welcome contributions to the C.B. Bot project. Here's how you can contribute:
 
 1. Fork the project.
-2. Create your feature branch (`git checkout -b feature/AmazingFeature`).
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`).
-4. Push to the branch (`git push origin feature/AmazingFeature`).
+2. Create your feature branch (`git checkout -b (https://github.com/Jonathen-Coders/The-C.B..git)`).
+3. Commit your changes (`git commit -m (https://github.com/Jonathen-Coders/The-C.B..git)`).
+4. Push to the branch (`git push origin (https://github.com/Jonathen-Coders/The-C.B..git)`).
 5. Open a pull request.
 
 ## FAQ
